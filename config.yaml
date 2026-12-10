@@ -1,0 +1,66 @@
+project:
+  name: Network Intrusion Detection
+  random_state: 42
+
+dataset:
+  name: UNSW-NB15
+  train_path: data/raw/UNSW_NB15_training-set.csv
+  test_path: data/raw/UNSW_NB15_testing-set.csv
+  processed_path: data/processed
+
+features:
+  identifier: id
+
+  binary_target: label
+  multiclass_target: attack_cat
+
+  excluded_features:
+    - is_ftp_login
+
+  categorical_features:
+    - proto
+    - service
+    - state
+
+splitting:
+  validation_size: 0.20
+  strategy: stratified_group
+  stratify_by: attack_cat
+
+preprocessing:
+  preserve_outliers: true
+  preserve_conflicting_labels: true
+  unspecified_service: "-"
+  handle_unknown: ignore
+
+  random_forest:
+    scaling: false
+
+  ann:
+    scaling: standard
+
+    log_features:
+      - dur
+      - spkts
+      - dpkts
+      - sbytes
+      - dbytes
+      - rate
+      - sload
+      - dload
+      - sloss
+      - dloss
+      - sinpkt
+      - dinpkt
+      - sjit
+      - djit
+      - trans_depth
+      - response_body_len
+
+artifacts:
+  models_path: models
+  reports_path: reports
+  figures_path: reports/figures
+
+evaluation:
+  primary_metric: f1_macro
