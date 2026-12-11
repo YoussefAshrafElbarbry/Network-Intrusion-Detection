@@ -1,0 +1,8 @@
+Metric,Value
+Training Records,140273
+Unique Feature Groups,80848
+Repeated Feature Groups,7814
+Same-Label Duplicate Records,54070
+Conflicting Groups,1419
+Records in Conflicting Groups,24406
+Shared Train-Validation Groups,0

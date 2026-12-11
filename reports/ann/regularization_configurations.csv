@@ -1,0 +1,4 @@
+Experiment,Alpha,Dropout,L2
+ANN-07A Dropout,0.35,0.1,0.0
+ANN-07B L2,0.35,0.0,1e-05
+ANN-07C Dropout + L2,0.35,0.1,1e-05

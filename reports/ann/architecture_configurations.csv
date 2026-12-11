@@ -1,0 +1,5 @@
+Experiment,Hidden Layers,Depth,Alpha,Dropout,L2
+ANN-07A Reference,"[128, 64, 32]",3,0.35,0.1,0.0
+ANN-08A Wider,"[256, 128, 64]",3,0.35,0.1,0.0
+ANN-08B Deeper,"[128, 64, 64, 32]",4,0.35,0.1,0.0
+ANN-08C Shallow,"[128, 64]",2,0.35,0.1,0.0

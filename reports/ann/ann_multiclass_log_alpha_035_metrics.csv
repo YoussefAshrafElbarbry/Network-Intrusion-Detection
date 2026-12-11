@@ -1,0 +1,2 @@
+accuracy,balanced_accuracy,precision_macro,recall_macro,f1_macro,f1_weighted,training_f1_macro,f1_macro_gap,training_time_seconds,prediction_time_seconds,epochs_completed,best_epoch,best_val_loss,selected_epoch_val_loss,checkpoint_monitor,best_monitor_value,model_size_mb
+0.8114235200182502,0.5966355301759223,0.6229210695613288,0.5966355301759223,0.5868997723074236,0.8054530688069979,0.6022409367388214,0.015341164431397769,35.634692699997686,0.22137429999565938,27,20,0.4719248116016388,0.4785972237586975,val_f1_macro,0.5868997723074236,0.4354057312011719

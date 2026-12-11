@@ -1,0 +1,4 @@
+Experiment,Hidden Layers,Parameters,Dropout Layers,Output Shape,Status
+ANN-08A Wider,"[256, 128, 64]",91466,3,"(5, 10)",PASSED
+ANN-08B Deeper,"[128, 64, 64, 32]",39658,4,"(5, 10)",PASSED
+ANN-08C Shallow,"[128, 64]",33738,2,"(5, 10)",PASSED

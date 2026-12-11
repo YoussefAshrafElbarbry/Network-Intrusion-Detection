@@ -1,0 +1,5 @@
+Experiment,Removed Features,Raw Features,Encoded Features,Removed Encoded Features
+ANN-07A Reference,None,41,193,0
+ANN-10A Derived RTT,tcprtt,40,192,1
+ANN-10B TCP Window,dwin,40,192,1
+ANN-10C TCP Sequence,"stcpb, dtcpb",39,191,2

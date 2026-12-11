@@ -75,3 +75,17 @@ training:
     max_features: sqrt
     bootstrap: true
     n_jobs: -1
+
+  ann:
+    hidden_layers:
+      - 128
+      - 64
+      - 32
+    activation: relu
+    optimizer: adam
+    learning_rate: 0.001
+    batch_size: 256
+    epochs: 50
+    early_stopping_patience: 7
+    dropout_rate: 0.0
+    l2_regularization: 0.0

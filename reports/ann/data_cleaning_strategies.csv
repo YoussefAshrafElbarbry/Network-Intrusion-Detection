@@ -1,0 +1,5 @@
+Experiment,Training Records,Removed Records,Removed Percentage (%),Remaining Classes
+ANN-07A Reference,140273,0,0.0,10
+ANN-09A Deduplicated,86203,54070,38.546263357880704,10
+ANN-09B Conflict-Free,115867,24406,17.39892923085697,10
+ANN-09C Combined,79429,60844,43.3754179350267,10

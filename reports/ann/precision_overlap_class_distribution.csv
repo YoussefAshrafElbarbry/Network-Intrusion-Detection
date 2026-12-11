@@ -1,0 +1,11 @@
+,Original Validation,Overlapping Records,Non-Overlapping Records,Overlap Percentage (%)
+Normal,11200,424,10776,3.785714285714286
+Analysis,400,0,400,0.0
+Backdoor,349,0,349,0.0
+DoS,2453,0,2453,0.0
+Exploits,6679,0,6679,0.0
+Fuzzers,3637,0,3637,0.0
+Generic,8000,0,8000,0.0
+Reconnaissance,2098,0,2098,0.0
+Shellcode,226,0,226,0.0
+Worms,26,0,26,0.0

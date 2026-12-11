@@ -1,0 +1,2 @@
+accuracy,balanced_accuracy,precision_macro,recall_macro,f1_macro,f1_weighted,training_time_seconds,prediction_time_seconds,epochs_completed,best_epoch,model_size_mb
+0.8134196418387134,0.512984366312067,0.6913619106602784,0.512984366312067,0.5229372325231945,0.7868056254995637,49.15034529999684,0.3049421999967308,42,35,0.4354057312011719

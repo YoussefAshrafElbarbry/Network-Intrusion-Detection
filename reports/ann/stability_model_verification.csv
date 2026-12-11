@@ -1,0 +1,11 @@
+model,configuration,random_seed,input_features,output_classes,size_mb,status
+ann_stability_full_seed_123.keras,ANN-07A Reference,123,193,10,0.4416770935058594,PASSED
+ann_stability_full_seed_2026.keras,ANN-07A Reference,2026,193,10,0.4416770935058594,PASSED
+ann_stability_full_seed_21.keras,ANN-07A Reference,21,193,10,0.4416770935058594,PASSED
+ann_stability_full_seed_42.keras,ANN-07A Reference,42,193,10,0.4416770935058594,PASSED
+ann_stability_full_seed_7.keras,ANN-07A Reference,7,193,10,0.4416770935058594,PASSED
+ann_stability_tcp_sequence_seed_123.keras,ANN-10C TCP Sequence,123,191,10,0.4387474060058594,PASSED
+ann_stability_tcp_sequence_seed_2026.keras,ANN-10C TCP Sequence,2026,191,10,0.4387474060058594,PASSED
+ann_stability_tcp_sequence_seed_21.keras,ANN-10C TCP Sequence,21,191,10,0.4387474060058594,PASSED
+ann_stability_tcp_sequence_seed_42.keras,ANN-10C TCP Sequence,42,191,10,0.4387474060058594,PASSED
+ann_stability_tcp_sequence_seed_7.keras,ANN-10C TCP Sequence,7,191,10,0.4387474060058594,PASSED

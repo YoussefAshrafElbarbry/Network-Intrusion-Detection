@@ -1,0 +1,5 @@
+Experiment,Remaining Raw Features,Unique Groups,Shared Groups,Overlapping Validation Records,Overlap Percentage (%),Non-Overlapping Validation Records
+ANN-07A Reference,41,101040,0,0,0.0,35068
+ANN-10A Derived RTT,40,101040,0,0,0.0,35068
+ANN-10B TCP Window,40,101040,0,0,0.0,35068
+ANN-10C TCP Sequence,39,101040,0,0,0.0,35068

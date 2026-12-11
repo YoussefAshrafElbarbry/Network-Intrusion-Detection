@@ -1,0 +1,37 @@
+{
+    "status": "provisional",
+    "experiment": "ANN-10C TCP Sequence",
+    "model_filename": "ann_multiclass_no_tcp_sequence.keras",
+    "preprocessor": "models/preprocessing/ann_log_preprocessor.joblib",
+    "task": "multiclass",
+    "input_features": 191,
+    "class_names": [
+        "Normal",
+        "Analysis",
+        "Backdoor",
+        "DoS",
+        "Exploits",
+        "Fuzzers",
+        "Generic",
+        "Reconnaissance",
+        "Shellcode",
+        "Worms"
+    ],
+    "normal_class_index": 0,
+    "attack_score_method": "one_minus_normal_probability",
+    "decision_operator": ">=",
+    "scores_calibrated": false,
+    "feature_metadata": "feature_ablation_metadata.json",
+    "operating_modes": {
+        "high_sensitivity": 0.52,
+        "balanced": 0.6,
+        "low_false_alarm": 0.63
+    },
+    "default_mode": "balanced",
+    "default_threshold": 0.6,
+    "selection_metric": "f1_macro",
+    "validation_records": 34644,
+    "validation_mask_sha256": "3eda9027ff40754213d4b9d077e54356d798e4612da8a2596e8d3aa19881659d",
+    "validation_mask_path": "data/processed/ann_non_overlapping_validation_mask.npy",
+    "official_test_evaluated": false
+}

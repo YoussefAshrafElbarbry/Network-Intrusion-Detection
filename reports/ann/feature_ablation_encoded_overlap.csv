@@ -1,0 +1,5 @@
+Experiment,Encoded Features,Overlapping Validation Records,Overlap Percentage (%)
+ANN-07A Reference,193,424,1.2090795026805066
+ANN-10A Derived RTT,192,424,1.2090795026805066
+ANN-10B TCP Window,192,424,1.2090795026805066
+ANN-10C TCP Sequence,191,424,1.2090795026805066
